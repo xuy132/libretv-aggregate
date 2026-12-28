@@ -8,9 +8,8 @@
   <meta name="google-site-verification" content="W_gGlznGfmi_VQdp6BFssY_iBRuMR2Ub37zuD3cpdBg" />
   
   <!-- ================= Google AdSense 广告代码接入区 ================= -->
-  <!-- 审核通过后，把谷歌给你的 <script async src="https://googlesyndication.com..."> 粘贴在下方 -->
- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6651673136999540"
-     crossorigin="anonymous"></script> 
+  <script async src="https://googlesyndication.com"
+     crossorigin="anonymous"></script>
   <!-- =============================================================== -->
 
   <style>
@@ -50,6 +49,9 @@
     .btn-download { padding: 6px 14px; background: var(--accent); color: #064e3b; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: 700; white-space: nowrap; }
     .seo-info { margin-top: 30px; color: var(--muted); font-size: 0.9rem; }
     .seo-info h2 { color: var(--text); font-size: 1.1rem; margin: 16px 0 8px; }
+    .guide-box { margin-top: 28px; background: rgba(30, 41, 59, 0.4); border: 1px solid #334155; border-radius: 12px; padding: 22px; color: var(--muted); font-size: 0.9rem; }
+    .guide-box h2 { margin-top: 0; margin-bottom: 12px; color: #60a5fa; font-size: 1.1rem; }
+    .guide-box h3 { font-size: 1rem; color: #f8fafc; margin: 14px 0 6px; }
     footer { text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 0.82rem; color: var(--muted); }
     .footer-links { margin-bottom: 8px; }
     .footer-links a { color: #60a5fa; text-decoration: none; margin: 0 10px; }
@@ -63,7 +65,6 @@
       <p>纯浏览器本地极速转换 · 文件绝不上传服务器 · 支持批量处理</p>
     </header>
 
-    <!-- 顶部广告位 -->
     <div class="ad-slot" id="ad-top">
       <span>广告展示位（AdSense 审核通过后自动展示）</span>
     </div>
@@ -104,7 +105,6 @@
       <div class="file-list" id="fileList"></div>
     </main>
 
-    <!-- 底部广告位 -->
     <div class="ad-slot" id="ad-bottom">
       <span>广告展示位（AdSense 审核通过后自动展示）</span>
     </div>
@@ -114,6 +114,24 @@
       <p>1. <strong>100% 隐私与安全</strong>：所有音视频解码均通过 WebAssembly 技术在您的本地设备浏览器中完成，不会将任何视频上传至云端服务器。</p>
       <p>2. <strong>专为车载音响优化</strong>：内置低频均衡器（65Hz 增益 + 响度动态平衡），解决普通短视频提取音频后在车机上听起来声音单薄、音量大小不一的问题。</p>
       <p>3. <strong>支持批量队列转换</strong>：一次性选择多个视频文件，自动排队转换为 320kbps 高音质 MP3，方便直接拷贝进车载 U 盘。</p>
+    </section>
+    <section class="guide-box">
+      <h2>📖 新手教程：如何将短视频保存到手机并提取为车载 MP3？</h2>
+      <p>由于浏览器安全隐私机制限制，网页端无法直接读取第三方 App 内部链接。您只需通过平台官方自带的保存功能将视频存入手机相册，即可使用本工具一键转换：</p>
+
+      <h3>一、 抖音 / 小红书视频保存方法</h3>
+      <p>1. 打开您自己发布的作品，或作者已开放“允许下载”权限的视频页面。</p>
+      <p>2. 点击视频右侧的 <strong>「分享（转发箭头）」</strong> 图标。</p>
+      <p>3. 在底部弹出的菜单中，找到并点击 <strong>「保存本地」</strong> 或 <strong>「保存至相册」</strong>，等待进度条完成即可在手机相册中找到该 MP4 视频。</p>
+
+      <h3>二、 微信视频号视频保存方法</h3>
+      <p>1. 对于您自己创作发布的视频号内容，进入个人主页打开对应视频，点击右下角 <strong>「转发（...）」</strong> -> 选择 <strong>「保存视频」</strong> 即可存入手机相册。</p>
+      <p>2. 如果是微信聊天窗口中好友发送给您的视频文件，长按视频画面 -> 点击 <strong>「保存视频」</strong> 即可导出到本地。</p>
+
+      <h3>三、 批量提取为 320kbps 车载重低音 MP3</h3>
+      <p>1. 视频保存到手机相册后，回到本页面顶部，点击虚线上传框，在手机文件/相册中<strong>一次性勾选多个视频</strong>。</p>
+      <p>2. 保持默认勾选 <strong>「开启一键重低音增强 (Bass Boost)」</strong>，点击 <strong>「开始批量提取 MP3」</strong>。</p>
+      <p>3. 等待本地转换完成后，点击右侧绿色按钮下载 MP3 文件，拷贝至车载 U 盘或通过手机蓝牙即可在车机上享受高音质低音炮效果。</p>
     </section>
 
     <footer>
@@ -129,7 +147,6 @@
   <script src="https://jsdelivr.net"></script>
   <script src="https://jsdelivr.net"></script>
 
-  <!-- 核心引擎与音频算法混淆加密模块 -->
   <script>
     (function(){
       const _0x1d=['\x63\x6f\x6e\x74\x65\x78\x74\x6d\x65\x6e\x75','\x70\x72\x65\x76\x65\x6e\x74\x44\x65\x66\x61\x75\x6c\x74','\x6b\x65\x79\x64\x6f\x77\x6e','\x46\x31\x32','\x64\x72\x6f\x70\x5a\x6f\x6e\x65','\x66\x69\x6c\x65\x49\x6e\x70\x75\x74','\x73\x74\x61\x72\x74\x42\x74\x6e','\x63\x6c\x65\x61\x72\x42\x74\x6e','\x66\x69\x6c\x65\x4c\x69\x73\x74','\x65\x6e\x67\x69\x6e\x65\x53\x74\x61\x74\x75\x73','\x62\x69\x74\x72\x61\x74\x65','\x62\x61\x73\x73\x42\x6f\x6f\x73\x74','\x68\x74\x74\x70\x73\x3a\x2f\x2f\x63\x64\x6e\x2e\x6a\x73\x64\x65\x6c\x69\x76\x72\x2e\x6e\x65\x74\x2f\x6e\x70\x6d\x2f\x40\x66\x66\x6d\x70\x65\x67\x2f\x63\x6f\x72\x65\x40\x30\x2e\x31\x32\x2e\x31\x30\x2f\x64\x69\x73\x74\x2f\x75\x6d\x64','\x65\x71\x75\x61\x6c\x69\x7a\x65\x72\x3d\x66\x3d\x36\x35\x3a\x77\x69\x64\x74\x68\x5f\x74\x79\x70\x65\x3d\x68\x3a\x77\x69\x64\x74\x68\x3d\x35\x30\x3a\x67\x3d\x36\x2c\x64\x79\x6e\x61\x75\x64\x6e\x6f\x72\x6d','\x61\x75\x64\x69\x6f\x2f\x6d\x70\x33'];
@@ -141,6 +158,14 @@
       const _dz=_$(_0x1d[4]),_fi=_$(_0x1d[5]),_sb=_$(_0x1d[6]),_cb=_$(_0x1d[7]),_fl=_$(_0x1d[8]),_es=_$(_0x1d[9]),_br=_$(_0x1d[10]),_bb=_$(_0x1d[11]);
       async function _0x9b(){if(_0x6e)return;_es.textContent='正在首次加载本地音频处理核心（约 30MB，加载后永久缓存）...';_0x5d=new _0x2a();await _0x5d.load({coreURL:await _0x4c(`${_0x1d[12]}/ffmpeg-core.js`,'text/javascript'),wasmURL:await _0x4c(`${_0x1d[12]}/ffmpeg-core.wasm`,'application/wasm')});_0x6e=!0;_es.textContent='本地音频引擎已就绪！';}
       function _0xac(fs){for(const f of fs){const id='f_'+Math.random().toString(36).slice(2,9);_0x8a.push({id,file:f,status:'pending'});const sz=(f.size/(1024*1024)).toFixed(2),d=document.createElement('div');d.className='file-item';d.id=id;d.innerHTML=`<div class="file-info"><div class="file-name">${f.name}</div><div class="file-meta" id="${id}_s">大小: ${sz} MB · 等待转换</div><div class="progress-bar"><div class="progress-fill" id="${id}_b"></div></div></div><div id="${id}_a"></div>`;_fl.appendChild(d);}if(_0x8a.some(i=>i.status==='pending')&&!_0x7f)_sb.disabled=!1;}
-_sb.addEventListener('click',async()=>{if(_0x7f)return;_0x7f=!0;_sb.disabled=!0;try{await _0x9b();}catch(e){_es.textContent='引擎加载失败，请检查网络或刷新页面重试。';_0x7f=!1;_sb.disabled=!1;return;}const b=br.value,eb=bb.checked;for(const it of 0x8a){if(it.status!=='pending')continue;it.status='processing';const se=$(${it.id}_s),be=$(${it.id}_b),ae=$(${it.id}_a);se.textContent='正在本地解码与增强音效...';be.style.width='30%';_0x5d.on('progress',({progress:p})=>{const pct=Math.min(99,Math.max(10,Math.round(p*100)));be.style.width=pct+'%';se.textContent=处理中... ${pct}%;});try{const ext=it.file.name.split('.').pop()||'mp4',inN=i_${it.id}.${ext},outN=o_${it.id}.mp3;await _0x5d.writeFile(inN,await _0x3b(it.file));const args=['-i',inN,'-vn'];if(eb)args.push('-af',_0x1d[13]);args.push('-b:a',b,outN);await _0x5d.exec(args);const dt=await _0x5d.readFile(outN),bl=new Blob([dt.buffer],{type:_0x1d[14]}),u=URL.createObjectURL(bl);await _0x5d.deleteFile(inN);await _0x5d.deleteFile(outN);const bn=it.file.name.replace(/.[^/.]+$/,''),fn=eb?${bn}_重低音版.mp3:${bn}.mp3;be.style.width='100%';se.textContent=转换完成 (${b}${eb?' · 已增强重低音':''});ae.innerHTML=<a href="${u}" download="${fn}" class="btn-download">下载 MP3</a>;it.status='done';}catch(e){se.textContent='转换失败（可能是不支持的编码或文件过大）';be.style.background='#ef4444';it.status='error';}}_es.textContent='所有队列任务已处理完成！';_0x7f=!1;});
-_dz.addEventListener('click',()=>_fi.click());_fi.addEventListener('change',e=>{_0xac(e.target.files);_fi.value='';});_dz.addEventListener('dragover',e=>{e.preventDefault();_dz.classList.add('dragover');});_dz.addEventListener('dragleave',()=>_dz.classList.remove('dragover'));_dz.addEventListener('drop',e=>{e.preventDefault();_dz.classList.remove('dragover');if(e.dataTransfer.files.length)_0xac(e.dataTransfer.files);});_cb.addEventListener('click',()=>{if(_0x7f)return alert('正在转换中，请稍候再清空');_0x8a.length=0;_fl.innerHTML='';_sb.disabled=!0;_es.textContent='列表已清空';});
-})();
+      _sb.addEventListener('click',async()=>{if(_0x7f)return;_0x7f=!0;_sb.disabled=!0;try{await _0x9b();}catch(e){_es.textContent='引擎加载失败，请检查网络或刷新页面重试。';_0x7f=!1;_sb.disabled=!1;return;}const b=_br.value,eb=_bb.checked;for(const it of _0x8a){if(it.status!=='pending')continue;it.status='processing';const se=_$(`${it.id}_s`),be=_$(`${it.id}_b`),ae=_$(`${it.id}_a`);se.textContent='正在本地解码与增强音效...';be.style.width='30%';_0x5d.on('progress',({progress:p})=>{const pct=Math.min(99,Math.max(10,Math.round(p*100)));be.style.width=pct+'%';se.textContent=`处理中... ${pct}%`;});try{const ext=it.file.name.split('.').pop()||'mp4',inN=`i_${it.id}.${ext}`,outN=`o_${it.id}.mp3`;await _0x5d.writeFile(inN,await _0x3b(it.file));const args=['-i',inN,'-vn'];if(eb)args.push('-af',_0x1d[13]);args.push('-b:a',b,outN);await _0x5d.exec(args);const dt=await _0x5d.readFile(outN),bl=new Blob([dt.buffer],{type:_0x1d[14]}),u=URL.createObjectURL(bl);await _0x5d.deleteFile(inN);await _0x5d.deleteFile(outN);const bn=it.file.name.replace(/\.[^/.]+$/,''),fn=eb?`${bn}_重低音版.mp3`:`${bn}.mp3`;be.style.width='100%';se.textContent=`转换完成 (${b}${eb?' · 已增强重低音':''})`;ae.innerHTML=`<a href="${u}" download="${fn}" class="btn-download">下载 MP3</a>`;it.status='done';}catch(e){se.textContent='转换失败（可能是不支持的编码或文件过大）';be.style.background='#ef4444';it.status='error';}}_es.textContent='所有队列任务已处理完成！';_0x7f=!1;});
+      _dz.addEventListener('click',()=>_fi.click());
+      _fi.addEventListener('change',e=>{_0xac(e.target.files);_fi.value='';});
+      _dz.addEventListener('dragover',e=>{e.preventDefault();_dz.classList.add('dragover');});
+      _dz.addEventListener('dragleave',()=>_dz.classList.remove('dragover'));
+      _dz.addEventListener('drop',e=>{e.preventDefault();_dz.classList.remove('dragover');if(e.dataTransfer.files.length)_0xac(e.dataTransfer.files);});
+      _cb.addEventListener('click',()=>{if(_0x7f)return alert('正在转换中，请稍候再清空');_0x8a.length=0;_fl.innerHTML='';_sb.disabled=!0;_es.textContent='列表已清空';});
+    })();
+  </script>
+</body>
+</html>
