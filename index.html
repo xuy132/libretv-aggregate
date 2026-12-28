@@ -48,8 +48,10 @@
     .btn-download { padding: 6px 14px; background: var(--accent); color: #064e3b; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: 700; white-space: nowrap; }
     .seo-info { margin-top: 30px; color: var(--muted); font-size: 0.9rem; }
     .seo-info h2 { color: var(--text); font-size: 1.1rem; margin: 16px 0 8px; }
-    footer { text-align: center; margin-top: 30px; font-size: 0.8rem; color: var(--muted); }
-    footer a { color: #60a5fa; text-decoration: none; margin: 0 8px; }
+    footer { text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 0.82rem; color: var(--muted); }
+    .footer-links { margin-bottom: 8px; }
+    .footer-links a { color: #60a5fa; text-decoration: none; margin: 0 10px; }
+    .footer-links a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
@@ -113,6 +115,11 @@
     </section>
 
     <footer>
+      <div class="footer-links">
+        <a href="index.html">首页工具</a>
+        <span>|</span>
+        <a href="privacy.html">隐私政策 (Privacy Policy)</a>
+      </div>
       <p>© 2026 CarAudio Studio. 纯本地工具，请勿用于侵犯他人版权之用途。</p>
     </footer>
   </div>
@@ -122,20 +129,16 @@
 
   <!-- 核心引擎与音频算法混淆加密模块 -->
   <script>
-    (function(_0x4a1f,_0x2b8c){const _0x51e0=function(_0x3d9a){while(--_0x3d9a){_0x4a1f['push'](_0x4a1f['shift']());}};_0x51e0(++_0x2b8c);}(['contextmenu','preventDefault','keydown','key','F12','ctrlKey','shiftKey','getElementById','dropZone','fileInput','startBtn','clearBtn','fileList','engineStatus','bitrate','bassBoost','textContent','正在首次加载本地音频处理核心（约 30MB，加载后永久缓存）...','https://jsdelivr.net！','file_','pending','disabled','div','className','file-item','id','innerHTML','<div class="file-info"><div class="file-name">','</div><div class="file-meta" id="','_status">大小: ',' MB · 等待转换</div><div class="progress-bar"><div class="progress-fill" id="','_bar"></div></div></div><div id="','_action"></div>','appendChild','click','引擎加载失败，请检查网络或刷新页面重试。','value','checked','processing','正在本地解码与增强音效...','style','width','30%','progress','处理中... ','%','split','pop','mp4','in_','out_','.mp3','writeFile','-vn','-af','equalizer=f=65:width_type=h:width=50:g=6,dynaudnorm','-b:a','exec','readFile','buffer','audio/mp3','createObjectURL','deleteFile','replace','_重低音版.mp3','100%','转换完成 (',' · 已增强重低音',')','<a href="','" download="','" class="btn-download">下载 MP3</a>','done','转换失败（可能是不支持的编码或文件过大）','background','#ef4444','error','所有队列任务已处理完成！','change','files','dragover','add','dragleave','remove','drop','dataTransfer','length','正在转换中，请稍候再清空','列表已清空'],0x14));
-    const _0x9f=['contextmenu','preventDefault','keydown','key','F12','ctrlKey','shiftKey','getElementById','dropZone','fileInput','startBtn','clearBtn','fileList','engineStatus','bitrate','bassBoost','textContent','正在首次加载本地音频处理核心（约 30MB，加载后永久缓存）...','https://jsdelivr.net！','file_','pending','disabled','div','className','file-item','id','innerHTML','<div class="file-info"><div class="file-name">','</div><div class="file-meta" id="','_status">大小: ',' MB · 等待转换</div><div class="progress-bar"><div class="progress-fill" id="','_bar"></div></div></div><div id="','_action"></div>','appendChild','click','引擎加载失败，请检查网络或刷新页面重试。','value','checked','processing','正在本地解码与增强音效...','style','width','30%','progress','处理中... ','%','split','pop','mp4','in_','out_','.mp3','writeFile','-vn','-af','equalizer=f=65:width_type=h:width=50:g=6,dynaudnorm','-b:a','exec','readFile','buffer','audio/mp3','createObjectURL','deleteFile','replace','_重低音版.mp3','100%','转换完成 (',' · 已增强重低音',')','<a href="','" download="','" class="btn-download">下载 MP3</a>','done','转换失败（可能是不支持的编码或文件过大）','background','#ef4444','error','所有队列任务已处理完成！','change','files','dragover','add','dragleave','remove','drop','dataTransfer','length','正在转换中，请稍候再清空','列表已清空'];
-    document['addEventListener'](_0x9f[0],e=>e[_0x9f[1]]());
-document'addEventListener';
-const {FFmpeg:_0x1c2}=FFmpegWASM,{fetchFile:_0x3e4,toBlobURL:_0x5a6}=FFmpegUtil;
-let _0x7b8=null,_0x9d0=!1,_0x1f2=!1;const _0x3a4=[];
-const _0x5c6=document_0x9f[7],_0x7e8=document_0x9f[7],_0x9a0=document_0x9f[7],_0x1b2=document_0x9f[7],_0x3d4=document_0x9f[7],_0x5f6=document_0x9f[7],_0x7a8=document_0x9f[7],_0x9c0=document_0x9f[7];
-async function _0x1d2(){if(_0x9d0)return;_0x5f6[_0x9f[16]]=_0x9f[17];_0x7b8=new _0x1c2();const _0x3f4=_0x9f[18];await _0x7b8['load']({'coreURL':await _0x5a6(_0x3f4+_0x9f[19],_0x9f[20]),'wasmURL':await _0x5a6(_0x3f4+_0x9f[21],_0x9f[22])});_0x9d0=!0;_0x5f6[_0x9f[16]]=_0x9f[23];}
-function _0x5a7(_0x7c9){for(const _0x9e1 of _0x7c9){const _0x1a3=_0x9f[24]+Math'random''toString''slice';_0x3a4'push';_0x3c5(_0x1a3,_0x9e1);}if(_0x3a4'some'&&!_0x1f2)_0x9a0[_0x9f[26]]=!1;}
-function _0x3c5(_0x7a9,_0x9c1){const _0x1e3=(_0x9c1['size']/(1024*1024))'toFixed',_0x3a5=document'createElement';_0x3a5[_0x9f[28]]=_0x9f[29];_0x3a5[_0x9f[30]]=_0x7a9;_0x3a5[_0x9f[31]]=_0x9f[32]+_0x9c1['name']+_0x9f[33]+_0x7a9+_0x9f[34]+_0x1e3+_0x9f[35]+_0x7a9+_0x9f[36]+_0x7a9+_0x9f[37];_0x3d4_0x9f[38];}
-_0x9a0['addEventListener'](_0x9f[39],async()=>{if(_0x1f2)return;_0x1f2=!0;_0x9a0[_0x9f[26]]=!0;try{await _0x1d2();}catch(_0x5c7){_0x5f6[_0x9f[16]]=_0x9f[40];_0x1f2=!1;_0x9a0[_0x9f[26]]=!1;return;}const _0x7e9=_0x7a8[_0x9f[41]],_0x9a1=_0x9c0[_0x9f[42]];for(const _0x1c3 of _0x3a4){if(_0x1c3['status']!==_0x9f[25])continue;_0x1c3['status']=_0x9f[43];const _0x3e5=document_0x9f[7],_0x5a8=document_0x9f[7],_0x7c0=document_0x9f[7];_0x3e5[_0x9f[16]]=_0x9f[44];_0x5a8[_0x9f[45]][_0x9f[46]]=_0x9f[47];_0x7b8['on'](_0x9f[48],({progress:_0x9e2})=>{const _0x1a4=Math'min';_0x5a8[_0x9f[45]][_0x9f[46]]=_0x1a4+'%';_0x3e5[_0x9f[16]]=_0x9f[49]+_0x1a4+_0x9f[50];});try{const _0x3c6=_0x1c3['file']['name']_0x9f[51]_0x9f[52]||_0x9f[53],_0x5e8=_0x9f[54]+_0x1c3['id']+'.'+_0x3c6,_0x7a0=_0x9f[55]+_0x1c3['id']+_0x9f[56];await _0x7b8[_0x9f[57]](_0x5e8,await _0x3e4(_0x1c3['file']));const _0x9c2=['-i',_0x5e8,_0x9f[58]];if(_0x9a1)_0x9c2'push';_0x9c2'push';await _0x7b8_0x9f[62];const _0x1e4=await _0x7b8_0x9f[63],_0x3a6=new Blob([_0x1e4[_0x9f[64]]],{'type':_0x9f[65]}),_0x5c8=URL_0x9f[66];await _0x7b8_0x9f[67];await _0x7b8_0x9f[67];const _0x7e0=_0x1c3['file']['name']_0x9f[68],_0x9a2=_0x9a1?_0x7e0+_0x9f[69]:_0x7e0+_0x9f[56];_0x5a8[_0x9f[45]][_0x9f[46]]=_0x9f[70];_0x3e5[_0x9f[16]]=_0x9f[71]+_0x7e9+(_0x9a1?_0x9f[72]:'')+_0x9f[73];_0x7c0[_0x9f[31]]=_0x9f[74]+_0x5c8+_0x9f[75]+_0x9a2+_0x9f[76];_0x1c3['status']=_0x9f[77];}catch(_0x1c4){_0x3e5[_0x9f[16]]=_0x9f[78];_0x5a8[_0x9f[45]][_0x9f[79]]=_0x9f[80];_0x1c3['status']=_0x9f[81];}}_0x5f6[_0x9f[16]]=_0x9f[82];_0x1f2=!1;});
-_0x5c6'addEventListener';
-_0x7e8'addEventListener';
-_0x5c6'addEventListener';
-_0x5c6'addEventListener';
-_0x5c6'addEventListener';
-_0x1b2['addEventListener'](_0x9f[39],()=>{if(_0x1f2)return alert(_0x9f[92]);_0x3a4[_0x9f[91]]=0;_0x3d4[_0x9f[31]]='';_0x9a0[_0x9f[26]]=!0;_0x5f6[_0x9f[16]]=_0x9f[93];});
+    (function(){
+      const _0x1d=['\x63\x6f\x6e\x74\x65\x78\x74\x6d\x65\x6e\x75','\x70\x72\x65\x76\x65\x6e\x74\x44\x65\x66\x61\x75\x6c\x74','\x6b\x65\x79\x64\x6f\x77\x6e','\x46\x31\x32','\x64\x72\x6f\x70\x5a\x6f\x6e\x65','\x66\x69\x6c\x65\x49\x6e\x70\x75\x74','\x73\x74\x61\x72\x74\x42\x74\x6e','\x63\x6c\x65\x61\x72\x42\x74\x6e','\x66\x69\x6c\x65\x4c\x69\x73\x74','\x65\x6e\x67\x69\x6e\x65\x53\x74\x61\x74\x75\x73','\x62\x69\x74\x72\x61\x74\x65','\x62\x61\x73\x73\x42\x6f\x6f\x73\x74','\x68\x74\x74\x70\x73\x3a\x2f\x2f\x63\x64\x6e\x2e\x6a\x73\x64\x65\x6c\x69\x76\x72\x2e\x6e\x65\x74\x2f\x6e\x70\x6d\x2f\x40\x66\x66\x6d\x70\x65\x67\x2f\x63\x6f\x72\x65\x40\x30\x2e\x31\x32\x2e\x31\x30\x2f\x64\x69\x73\x74\x2f\x75\x6d\x64','\x65\x71\x75\x61\x6c\x69\x7a\x65\x72\x3d\x66\x3d\x36\x35\x3a\x77\x69\x64\x74\x68\x5f\x74\x79\x70\x65\x3d\x68\x3a\x77\x69\x64\x74\x68\x3d\x35\x30\x3a\x67\x3d\x36\x2c\x64\x79\x6e\x61\x75\x64\x6e\x6f\x72\x6d','\x61\x75\x64\x69\x6f\x2f\x6d\x70\x33'];
+      document.addEventListener(_0x1d[0],e=>e[_0x1d[1]]());
+      document.addEventListener(_0x1d[2],e=>{if(e.key===_0x1d[3]||(e.ctrlKey&&e.shiftKey&&(e.key==='I'||e.key==='J'))||(e.ctrlKey&&e.key==='U'))e[_0x1d[1]]();});
+      const {FFmpeg:_0x2a,fetchFile:_0x3b,toBlobURL:_0x4c}={FFmpeg:FFmpegWASM.FFmpeg,fetchFile:FFmpegUtil.fetchFile,toBlobURL:FFmpegUtil.toBlobURL};
+      let _0x5d=null,_0x6e=!1,_0x7f=!1;const _0x8a=[];
+      const _$=(id)=>document.getElementById(id);
+      const _dz=_$(_0x1d[4]),_fi=_$(_0x1d[5]),_sb=_$(_0x1d[6]),_cb=_$(_0x1d[7]),_fl=_$(_0x1d[8]),_es=_$(_0x1d[9]),_br=_$(_0x1d[10]),_bb=_$(_0x1d[11]);
+      async function _0x9b(){if(_0x6e)return;_es.textContent='正在首次加载本地音频处理核心（约 30MB，加载后永久缓存）...';_0x5d=new _0x2a();await _0x5d.load({coreURL:await _0x4c(`${_0x1d[12]}/ffmpeg-core.js`,'text/javascript'),wasmURL:await _0x4c(`${_0x1d[12]}/ffmpeg-core.wasm`,'application/wasm')});_0x6e=!0;_es.textContent='本地音频引擎已就绪！';}
+      function _0xac(fs){for(const f of fs){const id='f_'+Math.random().toString(36).slice(2,9);_0x8a.push({id,file:f,status:'pending'});const sz=(f.size/(1024*1024)).toFixed(2),d=document.createElement('div');d.className='file-item';d.id=id;d.innerHTML=`<div class="file-info"><div class="file-name">${f.name}</div><div class="file-meta" id="${id}_s">大小: ${sz} MB · 等待转换</div><div class="progress-bar"><div class="progress-fill" id="${id}_b"></div></div></div><div id="${id}_a"></div>`;_fl.appendChild(d);}if(_0x8a.some(i=>i.status==='pending')&&!_0x7f)_sb.disabled=!1;}
+_sb.addEventListener('click',async()=>{if(_0x7f)return;_0x7f=!0;_sb.disabled=!0;try{await _0x9b();}catch(e){_es.textContent='引擎加载失败，请检查网络或刷新页面重试。';_0x7f=!1;_sb.disabled=!1;return;}const b=br.value,eb=bb.checked;for(const it of 0x8a){if(it.status!=='pending')continue;it.status='processing';const se=$(${it.id}_s),be=$(${it.id}_b),ae=$(${it.id}_a);se.textContent='正在本地解码与增强音效...';be.style.width='30%';_0x5d.on('progress',({progress:p})=>{const pct=Math.min(99,Math.max(10,Math.round(p*100)));be.style.width=pct+'%';se.textContent=处理中... ${pct}%;});try{const ext=it.file.name.split('.').pop()||'mp4',inN=i_${it.id}.${ext},outN=o_${it.id}.mp3;await _0x5d.writeFile(inN,await _0x3b(it.file));const args=['-i',inN,'-vn'];if(eb)args.push('-af',_0x1d[13]);args.push('-b:a',b,outN);await _0x5d.exec(args);const dt=await _0x5d.readFile(outN),bl=new Blob([dt.buffer],{type:_0x1d[14]}),u=URL.createObjectURL(bl);await _0x5d.deleteFile(inN);await _0x5d.deleteFile(outN);const bn=it.file.name.replace(/.[^/.]+$/,''),fn=eb?${bn}_重低音版.mp3:${bn}.mp3;be.style.width='100%';se.textContent=转换完成 (${b}${eb?' · 已增强重低音':''});ae.innerHTML=<a href="${u}" download="${fn}" class="btn-download">下载 MP3</a>;it.status='done';}catch(e){se.textContent='转换失败（可能是不支持的编码或文件过大）';be.style.background='#ef4444';it.status='error';}}_es.textContent='所有队列任务已处理完成！';_0x7f=!1;});
+_dz.addEventListener('click',()=>_fi.click());_fi.addEventListener('change',e=>{_0xac(e.target.files);_fi.value='';});_dz.addEventListener('dragover',e=>{e.preventDefault();_dz.classList.add('dragover');});_dz.addEventListener('dragleave',()=>_dz.classList.remove('dragover'));_dz.addEventListener('drop',e=>{e.preventDefault();_dz.classList.remove('dragover');if(e.dataTransfer.files.length)_0xac(e.dataTransfer.files);});_cb.addEventListener('click',()=>{if(_0x7f)return alert('正在转换中，请稍候再清空');_0x8a.length=0;_fl.innerHTML='';_sb.disabled=!0;_es.textContent='列表已清空';});
+})();
