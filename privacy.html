@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隐私政策 (Privacy Policy) - CarAudio Studio</title>
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --border: #334155; --primary: #60a5fa; --text: #f8fafc; --muted: #94a3b8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding: 24px 16px; }
+    .container { max-width: 800px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 32px; box-shadow: 0 10px 25px rgba(0,0,0,0.3); }
+    h1 { font-size: 1.6rem; margin-bottom: 8px; color: var(--primary); }
+    .date { font-size: 0.85rem; color: var(--muted); margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 1.15rem; margin: 22px 0 10px; color: #f1f5f9; }
+    p, li { font-size: 0.95rem; color: #cbd5e1; margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 14px; }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .back-btn { display: inline-block; margin-top: 24px; padding: 10px 20px; background: #3b82f6; color: #fff; border-radius: 8px; font-weight: 600; font-size: 0.9rem; }
+    .back-btn:hover { background: #2563eb; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>隐私政策 (Privacy Policy)</h1>
+    <p class="date">最后更新日期：2026年12月28日 · 适用站点：CarAudio Studio</p>
+
+    <p>欢迎访问 <strong>CarAudio Studio</strong>（以下简称“本网站”）。我们高度重视您的个人隐私与数据安全。本隐私政策旨在向您清晰说明您在使用本网站提供的在线音视频本地转换工具时，我们如何处理相关数据。</p>
+
+    <h2>1. 本地文件处理与零上传原则</h2>
+    <p>本网站提供的“视频提取 MP3”及“车载重低音增强”功能均基于浏览器端 WebAssembly（FFmpeg.wasm）技术运行：</p>
+    <ul>
+      <li><strong>不上传服务器</strong>：您选择或拖拽至本页面的所有视频与音频文件，均在您自己的设备本地内存中完成解码与转换，<strong>绝不会上传至本网站或任何第三方服务器</strong>。</li>
+      <li><strong>不存储用户媒体</strong>：一旦您关闭或刷新网页，浏览器分配的临时内存数据将被立即销毁，我们无法查看、备份或留存您的任何文件内容。</li>
+    </ul>
+
+    <h2>2. 日志文件与基础统计</h2>
+    <p>与大多数标准网站一样，本网站托管服务商（Cloudflare Pages）可能会记录常规的访问日志信息，包括互联网协议（IP）地址、浏览器类型、访问时间戳及引荐页面。这些信息仅用于维护网站安全、防止恶意攻击及分析整体流量趋势，不会与任何个人身份信息关联。</p>
+
+    <h2>3. Cookie 与第三方广告（Google AdSense）</h2>
+    <p>本网站使用 <strong>Google AdSense</strong> 展示广告以维持免费服务运营：</p>
+    <ul>
+      <li>Google 作为第三方供应商，会使用 Cookie（包括 DoubleClick DART Cookie）根据您先前对本网站或互联网上其他网站的访问记录来向您投放相关广告。</li>
+      <li>您可以通过访问 <a href="https://google.com" target="_blank" rel="noopener noreferrer">Google 广告设置</a> 选择停用个性化广告 Cookie。</li>
+      <li>第三方广告商在向您的浏览器发送广告时，可能会自动获取您的 IP 地址，或使用 Cookie、JavaScript 等技术来衡量广告效果。本网站无法访问或控制第三方广告商所使用的这些 Cookie。</li>
+    </ul>
+
+    <h2>4. 版权与合规声明</h2>
+    <p>本网站仅提供纯技术性的本地格式转换工具。用户在使用本工具处理音视频文件时，须自行确保拥有该文件的合法权利或已获得版权方授权，严禁将本工具用于侵犯他人著作权或传播非法内容。</p>
+
+    <h2>5. 政策更新与联系方式</h2>
+    <p>我们可能会不时更新本隐私政策，更新后的内容将在本页面发布并立即生效。如果您对本隐私政策有任何疑问，请通过网站首页底部渠道与站点管理员联系。</p>
+
+    <a href="index.html" class="back-btn">← 返回工具首页</a>
+  </div>
+
+  <script>
+    (function(){
+      document.addEventListener('contextmenu', function(e){ e.preventDefault(); });
+      document.addEventListener('keydown', function(e){
+        if(e.key === 'F12' || (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'J')) || (e.ctrlKey && e.key === 'U')){
+          e.preventDefault();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
