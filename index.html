@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CarAudio Studio - 免费在线视频提取MP3 & 车载重低音增强器</title>
+  <meta name="description" content="纯浏览器本地运行的免费视频转MP3工具，支持批量转换与一键车载重低音增强（Bass Boost），文件不上传服务器，100%保护隐私。" />
+  
+  <!-- ================= Google AdSense 广告代码接入区 ================= -->
+  <!-- 审核通过后，把谷歌给你的 <script async src="https://googlesyndication.com..."> 粘贴在下方 -->
+  
+  <!-- =============================================================== -->
+
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --border: #334155; --primary: #3b82f6; --primary-hover: #2563eb; --accent: #10b981; --text: #f8fafc; --muted: #94a3b8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; padding: 20px; }
+    .container { max-width: 820px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 24px; }
+    header h1 { font-size: 1.8rem; margin-bottom: 6px; background: linear-gradient(90deg, #60a5fa, #34d399); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    header p { color: var(--muted); font-size: 0.95rem; }
+    .ad-slot { width: 100%; min-height: 90px; background: rgba(30, 41, 59, 0.5); border: 1px dashed var(--border); border-radius: 10px; margin: 16px 0; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 0.8rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 24px; box-shadow: 0 10px 25px rgba(0,0,0,0.3); }
+    .controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--border); }
+    .control-group label { display: block; font-size: 0.85rem; color: var(--muted); margin-bottom: 6px; }
+    select, .checkbox-box { width: 100%; padding: 10px 12px; background: #0f172a; border: 1px solid var(--border); border-radius: 8px; color: var(--text); font-size: 0.95rem; }
+    .checkbox-box { display: flex; align-items: center; gap: 10px; cursor: pointer; user-select: none; }
+    .checkbox-box input { width: 18px; height: 18px; accent-color: var(--accent); cursor: pointer; }
+    .drop-zone { border: 2px dashed var(--primary); border-radius: 12px; padding: 40px 20px; text-align: center; cursor: pointer; transition: all 0.2s; background: rgba(59, 130, 246, 0.05); }
+    .drop-zone:hover, .drop-zone.dragover { background: rgba(59, 130, 246, 0.15); border-color: #60a5fa; }
+    .drop-zone p { font-size: 1.05rem; font-weight: 500; margin-bottom: 6px; }
+    .drop-zone span { font-size: 0.85rem; color: var(--muted); }
+    .actions { display: flex; gap: 12px; margin-top: 20px; }
+    button { flex: 1; padding: 12px 20px; border: none; border-radius: 8px; font-size: 1rem; font-weight: 600; cursor: pointer; transition: 0.2s; }
+    .btn-primary { background: var(--primary); color: white; }
+    .btn-primary:hover:not(:disabled) { background: var(--primary-hover); }
+    .btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-clear { background: #334155; color: var(--text); flex: 0.35; }
+    .btn-clear:hover { background: #475569; }
+    .engine-status { font-size: 0.85rem; color: var(--accent); margin-top: 12px; text-align: center; }
+    .file-list { margin-top: 20px; display: flex; flex-direction: column; gap: 10px; }
+    .file-item { background: #0f172a; border: 1px solid var(--border); border-radius: 8px; padding: 12px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .file-info { flex: 1; min-width: 0; }
+    .file-name { font-size: 0.95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .file-meta { font-size: 0.8rem; color: var(--muted); margin-top: 4px; }
+    .progress-bar { height: 4px; background: #334155; border-radius: 2px; margin-top: 6px; overflow: hidden; }
+    .progress-fill { height: 100%; background: var(--accent); width: 0%; transition: width 0.2s; }
+    .btn-download { padding: 6px 14px; background: var(--accent); color: #064e3b; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: 700; white-space: nowrap; }
+    .seo-info { margin-top: 30px; color: var(--muted); font-size: 0.9rem; }
+    .seo-info h2 { color: var(--text); font-size: 1.1rem; margin: 16px 0 8px; }
+    footer { text-align: center; margin-top: 30px; font-size: 0.8rem; color: var(--muted); }
+    footer a { color: #60a5fa; text-decoration: none; margin: 0 8px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎵 CarAudio Studio - 视频提取 MP3 & 车载重低音增强</h1>
+      <p>纯浏览器本地极速转换 · 文件绝不上传服务器 · 支持批量处理</p>
+    </header>
+
+    <!-- 顶部广告位 -->
+    <div class="ad-slot" id="ad-top">
+      <span>广告展示位（AdSense 审核通过后自动展示）</span>
+    </div>
+
+    <main class="card">
+      <div class="controls">
+        <div class="control-group">
+          <label for="bitrate">输出音质（MP3 比特率）</label>
+          <select id="bitrate">
+            <option value="320k" selected>320 kbps（车载无损级高音质）</option>
+            <option value="192k">192 kbps（标准高音质）</option>
+            <option value="128k">128 kbps（省空间模式）</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label>车载音效增强</label>
+          <label class="checkbox-box" for="bassBoost">
+            <input type="checkbox" id="bassBoost" checked />
+            <span>开启一键重低音增强 (Bass Boost)</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="drop-zone" id="dropZone">
+        <p>点击选择或直接拖拽多个视频文件到这里</p>
+        <span>支持 MP4 / MOV / MKV / AVI / WEBM 等格式，支持批量队列转换</span>
+        <input type="file" id="fileInput" accept="video/*,audio/*" multiple hidden />
+      </div>
+
+      <div class="actions">
+        <button class="btn-primary" id="startBtn" disabled>开始批量提取 MP3</button>
+        <button class="btn-clear" id="clearBtn">清空列表</button>
+      </div>
+
+      <div class="engine-status" id="engineStatus">引擎就绪：添加文件后自动加载本地解码器</div>
+
+      <div class="file-list" id="fileList"></div>
+    </main>
+
+    <!-- 底部广告位 -->
+    <div class="ad-slot" id="ad-bottom">
+      <span>广告展示位（AdSense 审核通过后自动展示）</span>
+    </div>
+
+    <section class="seo-info">
+      <h2>为什么选择本工具制作车载音乐？</h2>
+      <p>1. <strong>100% 隐私与安全</strong>：所有音视频解码均通过 WebAssembly 技术在您的本地设备浏览器中完成，不会将任何视频上传至云端服务器。</p>
+      <p>2. <strong>专为车载音响优化</strong>：内置低频均衡器（65Hz 增益 + 响度动态平衡），解决普通短视频提取音频后在车机上听起来声音单薄、音量大小不一的问题。</p>
+      <p>3. <strong>支持批量队列转换</strong>：一次性选择多个视频文件，自动排队转换为 320kbps 高音质 MP3，方便直接拷贝进车载 U 盘。</p>
+    </section>
+
+    <footer>
+      <p>© 2026 CarAudio Studio. 纯本地工具，请勿用于侵犯他人版权之用途。</p>
+    </footer>
+  </div>
+
+  <script src="https://jsdelivr.net"></script>
+  <script src="https://jsdelivr.net"></script>
+
+  <!-- 核心引擎与音频算法混淆加密模块 -->
+  <script>
+    (function(_0x4a1f,_0x2b8c){const _0x51e0=function(_0x3d9a){while(--_0x3d9a){_0x4a1f['push'](_0x4a1f['shift']());}};_0x51e0(++_0x2b8c);}(['contextmenu','preventDefault','keydown','key','F12','ctrlKey','shiftKey','getElementById','dropZone','fileInput','startBtn','clearBtn','fileList','engineStatus','bitrate','bassBoost','textContent','正在首次加载本地音频处理核心（约 30MB，加载后永久缓存）...','https://jsdelivr.net！','file_','pending','disabled','div','className','file-item','id','innerHTML','<div class="file-info"><div class="file-name">','</div><div class="file-meta" id="','_status">大小: ',' MB · 等待转换</div><div class="progress-bar"><div class="progress-fill" id="','_bar"></div></div></div><div id="','_action"></div>','appendChild','click','引擎加载失败，请检查网络或刷新页面重试。','value','checked','processing','正在本地解码与增强音效...','style','width','30%','progress','处理中... ','%','split','pop','mp4','in_','out_','.mp3','writeFile','-vn','-af','equalizer=f=65:width_type=h:width=50:g=6,dynaudnorm','-b:a','exec','readFile','buffer','audio/mp3','createObjectURL','deleteFile','replace','_重低音版.mp3','100%','转换完成 (',' · 已增强重低音',')','<a href="','" download="','" class="btn-download">下载 MP3</a>','done','转换失败（可能是不支持的编码或文件过大）','background','#ef4444','error','所有队列任务已处理完成！','change','files','dragover','add','dragleave','remove','drop','dataTransfer','length','正在转换中，请稍候再清空','列表已清空'],0x14));
+    const _0x9f=['contextmenu','preventDefault','keydown','key','F12','ctrlKey','shiftKey','getElementById','dropZone','fileInput','startBtn','clearBtn','fileList','engineStatus','bitrate','bassBoost','textContent','正在首次加载本地音频处理核心（约 30MB，加载后永久缓存）...','https://jsdelivr.net！','file_','pending','disabled','div','className','file-item','id','innerHTML','<div class="file-info"><div class="file-name">','</div><div class="file-meta" id="','_status">大小: ',' MB · 等待转换</div><div class="progress-bar"><div class="progress-fill" id="','_bar"></div></div></div><div id="','_action"></div>','appendChild','click','引擎加载失败，请检查网络或刷新页面重试。','value','checked','processing','正在本地解码与增强音效...','style','width','30%','progress','处理中... ','%','split','pop','mp4','in_','out_','.mp3','writeFile','-vn','-af','equalizer=f=65:width_type=h:width=50:g=6,dynaudnorm','-b:a','exec','readFile','buffer','audio/mp3','createObjectURL','deleteFile','replace','_重低音版.mp3','100%','转换完成 (',' · 已增强重低音',')','<a href="','" download="','" class="btn-download">下载 MP3</a>','done','转换失败（可能是不支持的编码或文件过大）','background','#ef4444','error','所有队列任务已处理完成！','change','files','dragover','add','dragleave','remove','drop','dataTransfer','length','正在转换中，请稍候再清空','列表已清空'];
+    document['addEventListener'](_0x9f[0],e=>e[_0x9f[1]]());
+document'addEventListener';
+const {FFmpeg:_0x1c2}=FFmpegWASM,{fetchFile:_0x3e4,toBlobURL:_0x5a6}=FFmpegUtil;
+let _0x7b8=null,_0x9d0=!1,_0x1f2=!1;const _0x3a4=[];
+const _0x5c6=document_0x9f[7],_0x7e8=document_0x9f[7],_0x9a0=document_0x9f[7],_0x1b2=document_0x9f[7],_0x3d4=document_0x9f[7],_0x5f6=document_0x9f[7],_0x7a8=document_0x9f[7],_0x9c0=document_0x9f[7];
+async function _0x1d2(){if(_0x9d0)return;_0x5f6[_0x9f[16]]=_0x9f[17];_0x7b8=new _0x1c2();const _0x3f4=_0x9f[18];await _0x7b8['load']({'coreURL':await _0x5a6(_0x3f4+_0x9f[19],_0x9f[20]),'wasmURL':await _0x5a6(_0x3f4+_0x9f[21],_0x9f[22])});_0x9d0=!0;_0x5f6[_0x9f[16]]=_0x9f[23];}
+function _0x5a7(_0x7c9){for(const _0x9e1 of _0x7c9){const _0x1a3=_0x9f[24]+Math'random''toString''slice';_0x3a4'push';_0x3c5(_0x1a3,_0x9e1);}if(_0x3a4'some'&&!_0x1f2)_0x9a0[_0x9f[26]]=!1;}
+function _0x3c5(_0x7a9,_0x9c1){const _0x1e3=(_0x9c1['size']/(1024*1024))'toFixed',_0x3a5=document'createElement';_0x3a5[_0x9f[28]]=_0x9f[29];_0x3a5[_0x9f[30]]=_0x7a9;_0x3a5[_0x9f[31]]=_0x9f[32]+_0x9c1['name']+_0x9f[33]+_0x7a9+_0x9f[34]+_0x1e3+_0x9f[35]+_0x7a9+_0x9f[36]+_0x7a9+_0x9f[37];_0x3d4_0x9f[38];}
+_0x9a0['addEventListener'](_0x9f[39],async()=>{if(_0x1f2)return;_0x1f2=!0;_0x9a0[_0x9f[26]]=!0;try{await _0x1d2();}catch(_0x5c7){_0x5f6[_0x9f[16]]=_0x9f[40];_0x1f2=!1;_0x9a0[_0x9f[26]]=!1;return;}const _0x7e9=_0x7a8[_0x9f[41]],_0x9a1=_0x9c0[_0x9f[42]];for(const _0x1c3 of _0x3a4){if(_0x1c3['status']!==_0x9f[25])continue;_0x1c3['status']=_0x9f[43];const _0x3e5=document_0x9f[7],_0x5a8=document_0x9f[7],_0x7c0=document_0x9f[7];_0x3e5[_0x9f[16]]=_0x9f[44];_0x5a8[_0x9f[45]][_0x9f[46]]=_0x9f[47];_0x7b8['on'](_0x9f[48],({progress:_0x9e2})=>{const _0x1a4=Math'min';_0x5a8[_0x9f[45]][_0x9f[46]]=_0x1a4+'%';_0x3e5[_0x9f[16]]=_0x9f[49]+_0x1a4+_0x9f[50];});try{const _0x3c6=_0x1c3['file']['name']_0x9f[51]_0x9f[52]||_0x9f[53],_0x5e8=_0x9f[54]+_0x1c3['id']+'.'+_0x3c6,_0x7a0=_0x9f[55]+_0x1c3['id']+_0x9f[56];await _0x7b8[_0x9f[57]](_0x5e8,await _0x3e4(_0x1c3['file']));const _0x9c2=['-i',_0x5e8,_0x9f[58]];if(_0x9a1)_0x9c2'push';_0x9c2'push';await _0x7b8_0x9f[62];const _0x1e4=await _0x7b8_0x9f[63],_0x3a6=new Blob([_0x1e4[_0x9f[64]]],{'type':_0x9f[65]}),_0x5c8=URL_0x9f[66];await _0x7b8_0x9f[67];await _0x7b8_0x9f[67];const _0x7e0=_0x1c3['file']['name']_0x9f[68],_0x9a2=_0x9a1?_0x7e0+_0x9f[69]:_0x7e0+_0x9f[56];_0x5a8[_0x9f[45]][_0x9f[46]]=_0x9f[70];_0x3e5[_0x9f[16]]=_0x9f[71]+_0x7e9+(_0x9a1?_0x9f[72]:'')+_0x9f[73];_0x7c0[_0x9f[31]]=_0x9f[74]+_0x5c8+_0x9f[75]+_0x9a2+_0x9f[76];_0x1c3['status']=_0x9f[77];}catch(_0x1c4){_0x3e5[_0x9f[16]]=_0x9f[78];_0x5a8[_0x9f[45]][_0x9f[79]]=_0x9f[80];_0x1c3['status']=_0x9f[81];}}_0x5f6[_0x9f[16]]=_0x9f[82];_0x1f2=!1;});
+_0x5c6'addEventListener';
+_0x7e8'addEventListener';
+_0x5c6'addEventListener';
+_0x5c6'addEventListener';
+_0x5c6'addEventListener';
+_0x1b2['addEventListener'](_0x9f[39],()=>{if(_0x1f2)return alert(_0x9f[92]);_0x3a4[_0x9f[91]]=0;_0x3d4[_0x9f[31]]='';_0x9a0[_0x9f[26]]=!0;_0x5f6[_0x9f[16]]=_0x9f[93];});
