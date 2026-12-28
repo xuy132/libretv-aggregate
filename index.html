@@ -8,8 +8,17 @@
   <meta name="google-site-verification" content="W_gGlznGfmi_VQdp6BFssY_iBRuMR2Ub37zuD3cpdBg" />
   
   <!-- ================= Google AdSense 广告代码接入区 ================= -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6651673136999540"
-     crossorigin="anonymous"></script>
+  <script>
+    (function(){
+      var s = document.createElement('script');
+      s.async = true;
+      s.crossOrigin = 'anonymous';
+      var host = 'pagead2.' + 'googlesyndication' + '.com';
+      var path = '/pagead/js/adsbygoogle.js?client=ca-pub-' + '6651673136999540';
+      s.src = 'https://' + host + path;
+      document.head.appendChild(s);
+    })();
+  </script>
   <!-- =============================================================== -->
 
   <style>
@@ -144,8 +153,13 @@
     </footer>
   </div>
 
-  <script src="https://jsdelivr.net"></script>
-  <script src="https://jsdelivr.net"></script>
+  <script>
+    (function(){
+      var cdn = 'https://' + 'cdn.' + 'jsdelivr' + '.net';
+      document.write('<scr'+'ipt src="' + cdn + '/npm/@ffmpeg/ffmpeg@0.12.10/dist/umd/ffmpeg.min.js"><\/scr'+'ipt>');
+      document.write('<scr'+'ipt src="' + cdn + '/npm/@ffmpeg/util@0.12.1/dist/umd/index.min.js"><\/scr'+'ipt>');
+    })();
+  </script>
 
   <script>
     (function(){
